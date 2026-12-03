@@ -39,7 +39,7 @@ The script will prompt for your AgentRouter API key and let you pick a model —
 ## Features
 
 - ✅ Works on **any Linux distribution** (Ubuntu, Debian, Fedora, Arch, Kali, etc.)
-- ✅ **Interactive model picker** — choose from 7 AgentRouter models at setup time
+- ✅ **Interactive model picker** — choose from 8 AgentRouter models at setup time
 - ✅ **Auto-detects your shell** and writes to the correct RC file
 - ✅ Supports **Bash, Zsh, Fish, Ksh**, and any POSIX shell
 - ✅ Checks if Claude Code is installed — **installs it automatically** if missing
@@ -142,6 +142,7 @@ These are also exported directly into the **current session**, so Claude Code wo
 | 5 | `claude-opus-5` |
 | 6 | `claude-opus-5-5` |
 | 7 | `deepseek-v4-flash` *(default)* |
+| 8 | `deepseek-v4.1-flash` |
 
 ---
 

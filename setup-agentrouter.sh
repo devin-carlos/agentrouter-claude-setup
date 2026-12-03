@@ -38,9 +38,10 @@ echo "  4. claude-opus-4-8"
 echo "  5. claude-opus-5"
 echo "  6. claude-opus-5-5"
 echo "  7. deepseek-v4-flash"
+echo "  8. deepseek-v4.1-flash"
 echo
 
-read -rp "Enter your choice [1-7] (default: 7): " MODEL_CHOICE </dev/tty
+read -rp "Enter your choice [1-8] (default: 7): " MODEL_CHOICE </dev/tty
 
 MODEL_CHOICE="${MODEL_CHOICE:-7}"
 
@@ -52,6 +53,7 @@ case "$MODEL_CHOICE" in
     5) ANTHROPIC_MODEL="claude-opus-5" ;;
     6) ANTHROPIC_MODEL="claude-opus-5-5" ;;
     7) ANTHROPIC_MODEL="deepseek-v4-flash" ;;
+    8) ANTHROPIC_MODEL="deepseek-v4.1-flash" ;;
     *)
         echo
         echo "[WARNING] Invalid choice '$MODEL_CHOICE'. Using default: deepseek-v4-flash"
