@@ -57,7 +57,7 @@ The script will prompt for your AgentRouter API key — that's all you need to d
 | Linux (any distro) | Ubuntu, Debian, Fedora, Arch, Kali, etc. |
 | Bash | Script runs under `bash` |
 | `curl` | Required for Claude Code installation |
-| AgentRouter API key | Get one at [agentrouter.org](https://agentrouter.org) |
+| AgentRouter API key | Get one at [agentrouter.org](https://agentrouter.org/register?aff=H9Bz) |
 
 > Claude Code does **not** need to be installed beforehand — the script will offer to install it for you.
 
