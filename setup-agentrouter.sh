@@ -9,6 +9,9 @@ echo
 # AgentRouter Configuration
 # ======================================
 
+echo "If you don't have an API key yet, visit: https://agentrouter.org/register?aff=H9Bz"
+echo "and sign in with your GitHub account to create one."
+echo
 read -rp "Enter your AgentRouter API key: " API_KEY </dev/tty
 
 if [ -z "$API_KEY" ]; then
