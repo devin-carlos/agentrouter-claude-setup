@@ -32,7 +32,7 @@ curl -fsSL https://raw.githubusercontent.com/devin-carlos/agentrouter-claude-set
 The script will prompt for your AgentRouter API key — that's all you need to do.
 
 > **Need an AgentRouter API key?**
-> Sign up at [agentrouter.org](https://agentrouter.org) and generate a key from your dashboard.
+> Sign up at [agentrouter.org]((https://agentrouter.org/register?aff=H9Bz)) and generate a key from your dashboard.
 
 ---
 
